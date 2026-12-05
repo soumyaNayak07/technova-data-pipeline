@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: technova
+    database: technova_db
+    schema: raw
+    tables:
+      - name: employees
+        description: "This table contains employee information."
+      - name: departments
+        description: "This table contains department information."

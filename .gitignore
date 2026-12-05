@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# dbt generated files
+**/target/
+**/dbt_packages/
+**/dbt_internal_packages/
+**/logs/
+
+# IDE
+.vscode/
+.idea/

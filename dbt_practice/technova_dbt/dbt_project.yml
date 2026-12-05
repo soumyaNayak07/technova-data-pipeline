@@ -1,0 +1,27 @@
+
+name: technova_dbt
+
+profile: technova_dbt
+
+seed-paths: ["seeds"]
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  technova_dbt:
+    +schema: RAW
+
+models:
+  technova_dbt:
+    +static_analysis: strict
+
+    staging:
+      +materialized: view
+
+    marts:
+      +materialized: table
+      +schema: MARTS
